@@ -40,6 +40,7 @@
     #nixcord.enable = true;
     nixvim.enable = false;
     wpaperd.enable = false;
+    wayprompt.enable = false;
   };
 #
 #  cursor = {

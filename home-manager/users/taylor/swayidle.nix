@@ -16,9 +16,8 @@
       "graphical-session.target"
     ];
       events = {     
-        "before-sleep" = "${lock}";
+        "before-sleep" = lock;
         "lock" = lock;
-        "after-resume" = monitorsOn;
       };
       timeouts = [
         {

@@ -9,7 +9,7 @@
         shadow = "drop";
         button-variant = "basic";
         button-bg-opacity = lib.mkForce 0;
-        scale = 0.85;
+        scale = 0.75;
         layout = [
         {
           monitor = "*";
@@ -29,35 +29,36 @@
             "systray"
             "battery"
             "brightness"
+            "notifications"
           ];
         }
         ];
       };
-      styling = {
-        theme-provider = "wayle";
-        theming-monitor = "DP-4";
-      #  palette = {
-      #    bg = "#1e2030";
-      #    surface = "#222436";
-      #    elevated = "#2f334d";
-      #    fg = "#c8d3f5";
-      #    fg-muted = "#828bb8";
-      #    primary = "#82aaff";
-      #    red = "#ff757f";
-      #    yellow = "#ffc777";
-      #    green = "#c3e88d";
-      #    blue = "#86e1fc";
-      #  };
-      };
+      imports = [ "wayle-scheme.toml" ];
       modules = {
         battery = {
           icon-show = true;
           label-show = true;
         };
+        volume = {
+          scroll-up = "wayle audio output-volume +5";
+          scroll-down = "wayle audio output-volume -5";
+          middle-click = "wayle audio output-mute";
+        };
+        media = {
+          middle-click = "wayle media play-pause";
+          scroll-up = "/etc/nixos/home-manager/users/common/wayle-player-swap.sh next";
+          scroll-down = "/etc/nixos/home-manager/users/common/wayle-player-swap.sh prev";
+        };
         niri-workspaces = {
           display-mode = "icon";
           label-strategy = "index";
           app-icons-show = true;
+        };
+        brightness = {
+          scroll-up = "brightnessctl --class=backlight set +10%"; 
+          scroll-down = "brightnessctl --class=backlight set 10%-";
+          middle-click = "systemctl --user is-active --quiet wlsunset && systemctl --user stop wlsunset || systemctl --user start wlsunset";
         };
       };
     };

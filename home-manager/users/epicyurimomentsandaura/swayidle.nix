@@ -16,21 +16,20 @@
       "graphical-session.target"
     ];
       events = {     
-        "before-sleep" = "${lock}";
+        "before-sleep" = lock;
         "lock" = lock;
-        "after-resume" = monitorsOn;
       };
       timeouts = [
         {
-          timeout = 180;
+          timeout = 600;
           command = "${lock} --grace 5 --fade-in 1 -f";
         }
         {
-          timeout = 300;
+          timeout = 1200;
           command = monitorsOff;
         }
         {
-          timeout = 600;
+          timeout = 1800;
           command = "${systemctl} suspend";
         }
       ];

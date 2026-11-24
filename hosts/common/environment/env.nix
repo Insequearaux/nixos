@@ -24,10 +24,20 @@ in
       inputs.agenix.packages.x86_64-linux.default
       jdk
       xdg-desktop-portal
+      vlc
       brightnessctl
       xdg-desktop-portal-termfilechooser
       btop
+      wine
+      winetricks
+      wineWow64Packages.stable
+      bottles
       htop
+      _7zz
+      zip
+      swayimg
+      unzip
+      xdg-utils
       #thunar
       ];
     variables = {
@@ -59,7 +69,7 @@ in
     niri = {
       enable = true;
       nfsm.enable = true;
-      #useNautilus = false;
+      useNautilus = false;
     };
     zsh = {
       enable = true;
@@ -88,7 +98,5 @@ in
 #     ${lib.getExe pkgs.nh} home switch -- --flake /etc/nixos
 #    '';
 #};
-
-
 
 }
