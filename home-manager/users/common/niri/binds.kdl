@@ -88,17 +88,20 @@ binds {
     XF86MonBrightnessDown allow-when-locked=true { spawn "brightnessctl" "--class=backlight" "set" "10%-"; }
 
     // Some laptops have a key for toggling the touchpad.
-    //XF86TouchpadToggle repeat=false { toggle-touchpad; }
+   // XF86TouchpadOff repeat=false { toggle-touchpad; }
+    XF86Display { spawn "wdisplays"; }
 
+    //XF86Launch7
+    //XF86Favorites {  }
     // Open/close the Overview: a zoomed-out view of workspaces and windows.
     // You can also move the mouse into the top-left hot corner,
     // or do a four-finger swipe up on a touchpad.
     //
     // This is a release bind.
     // Press and release Mod by itself to trigger it.
-   // Mod+Tab {
-   // release { toggle-overlay; }
-   // }
+    //Mod {
+    //release { toggle-overlay; }
+    //}
 
     // You can also bind both press and release actions like so.
     // If the press action fires, the release action
@@ -336,7 +339,7 @@ binds {
     //
     // The allow-inhibiting=false property can be applied to other binds as well,
     // which ensures niri always processes them, even when an inhibitor is active.
-    Mod+Escape allow-inhibiting=false { toggle-keyboard-shortcuts-inhibit; }
+    Mod+Ctrl+Shift+Escape allow-inhibiting=false { toggle-keyboard-shortcuts-inhibit; }
 
     // The quit action will show a confirmation dialog to avoid accidental exits.
     Mod+Shift+E { quit; }

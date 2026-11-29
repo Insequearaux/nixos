@@ -12,6 +12,7 @@ window-rule {
     // - Flatpak Firefox (app-id is "org.mozilla.firefox")
     match title="^Picture-in-Picture$"
     match app-id="com.gabm.satty"
+    match app-id="com.tomjwatson.Emote"
     open-floating true
 }
 

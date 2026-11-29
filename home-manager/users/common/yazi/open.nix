@@ -1,18 +1,7 @@
 {pkgs,inputs,...}:{
   programs.yazi = {
     settings = {
-      mgr = {
-        show_hidden = true;
-      };
       opener = {
-        
-        extract = [
-	{
-          run = ''ouch d -y "$@"'';
-          desc = "Extract here with ouch"; 
-          for = "unix" ;
-        }
-        ];
 #        libreoffice = [
 #        {
 #          run = ''libreoffice %s'';
@@ -26,6 +15,12 @@
 #          desc = "imv"; 
 #        }
 #        ];      
+        extract = [
+        {
+          run = ''7zz x %s -o*'';
+          desc = "Extract here with 7zip";
+        }
+        ];
         xdg-open = [
         {
           run = "xdg-open %s";
@@ -36,14 +31,14 @@
       };
       open = {
         prepend_rules = [
-#        { mime = "applications/vnd.oasis.opendocument.text"; use = "ibreoffice"; }
+#        { mime = "application/vnd.oasis.opendocument.text"; use = "ibreoffice"; }
 #        { url = "*.odt"; use = "libreoffice"; }
-        {
-          mime = "applications/zip";
-          use = [ "extract" ];
-        }
         ];
         rules = [
+        {
+          mime = "application/zip";
+          use = [ "extract" ];
+        }
         {
           url = "*";
           use = [ "xdg-open" ];

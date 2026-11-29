@@ -9,7 +9,7 @@
         shadow = "drop";
         button-variant = "basic";
         button-bg-opacity = lib.mkForce 0;
-        scale = 0.75;
+        scale = 0.65;
         layout = [
         {
           monitor = "*";
@@ -18,6 +18,7 @@
             "media"
               "volume"
               "bluetooth"
+              "microphone"
               "cava"
           ];
           center = [
@@ -25,9 +26,11 @@
               "niri-workspaces"
           ];
           right = [
-            "network"
+            "cpu"
+            "ram"
             "systray"
             "battery"
+            "network"
             "brightness"
             "notifications"
           ];
@@ -39,6 +42,7 @@
         battery = {
           icon-show = true;
           label-show = true;
+          middle-click = "wayle power cycle";
         };
         volume = {
           scroll-up = "wayle audio output-volume +5";
@@ -56,9 +60,12 @@
           app-icons-show = true;
         };
         brightness = {
-          scroll-up = "brightnessctl --class=backlight set +10%"; 
-          scroll-down = "brightnessctl --class=backlight set 10%-";
+          scroll-up = "brightnessctl --class=backlight set 10%-"; 
+          scroll-down = "brightnessctl --class=backlight set +10%";
           middle-click = "systemctl --user is-active --quiet wlsunset && systemctl --user stop wlsunset || systemctl --user start wlsunset";
+        };
+        notification = {
+          middle-click = "wayle notify dismiss-all";
         };
       };
     };

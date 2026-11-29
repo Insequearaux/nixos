@@ -27,7 +27,8 @@
       _children = [
     {
       window-rule._children = [
-        {match._props = {app-id="Alacritty"; title="filePicker";};}
+        {match._props = {title="filePicker";};}
+        {match._props = {title="termfilechooser";};}
         {open-floating = true;}
       ];
     }
@@ -42,6 +43,9 @@
         };
         "Mod+Shift+N" = {
           spawn-sh = ["kitty -e nvim"];
+        };
+        "Mod+Escape" = {
+          spawn-sh = ["kitty -e btop"];
         };
         "Mod+Period" = {
           spawn = ["emote"];

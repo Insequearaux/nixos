@@ -16,7 +16,7 @@ xdg = {
       "application/vnd.ms-powerpoint" = ["libreoffice-impress.desktop"];
       "application/vnd.oasis.opendocument.spreadsheet" = ["libreoffice-calc.desktop"];
       "application/pdf" = ["floorp.desktop"];
-      "application/zip" = ["7zz.desktop"];
+      "application/zip" = ["yazi-archive.desktop"];
 
       "image/png" = ["swayimg.desktop"];
       "image/jpeg" = ["swayimg.desktop"];

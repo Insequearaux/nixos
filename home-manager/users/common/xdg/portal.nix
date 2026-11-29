@@ -1,28 +1,12 @@
-{pkgs,lib,inputs,config,...}:  let
-yazi =lib.getExe pkgs.yazi;
-kitty = lib.getExe pkgs.kitty;
-yazidesktop = pkgs.makeDesktopItem { name = "yaziopen";
-  desktopName = "yaziopen";
-  exec = "${kitty} --title filePicker -e ${yazi}" ;
-  terminal = false;};
-in {
+{pkgs,lib,inputs,config,...}: 
+{
   home = {
     sessionVariables = {
       GDK_DEBUG = "portals";
       GTK_USE_PORTAL = 0;
     };
   };
-#  home.packages = [
-#    yazidesktop
-#  ];
   xdg = {      
-    desktopEntries.yazi = {
-      name = "Yazi";
-      exec = "kitty -e yazi %u";
-      terminal = false;
-      mimeType = [ "inode/directory" ];
-    };
-
     portal = {
       enable = true;
       xdgOpenUsePortal = true;
@@ -30,13 +14,7 @@ in {
         xdg-desktop-portal-termfilechooser 
           xdg-desktop-portal-wlr
           xdg-desktop-portal-gtk
-          #inputs.yazi-picker.packages.${pkgs.system}.portal
       ];
-#    configPackages = with pkgs; lib.mkForce [
-#      xdg-desktop-portal-wlr
-#      xdg-desktop-portal-gtk
-#    ];
-#
       config =  {
         common = {
           default = [ "gtk" ];

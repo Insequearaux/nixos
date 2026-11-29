@@ -6,8 +6,8 @@
         prepend_keymap = [
         {
           on = ["T"];
-          run = "shell \'alacritty --working-directory \"$PWD\" &\' --orphan";
-          desc = "open alacritty in current dir";
+          run = "shell \'kitty --working-directory \"$PWD\" &\' --orphan";
+          desc = "open kitty in current dir";
         }
         {
           on = ["!"];
@@ -20,10 +20,16 @@
           desc = "smart enter";
         }
         {
-          on = ["p"];
+          on = ["P"];
           run = "plugin smart-paste";
           desc = "smart paste";
-        }       {
+        }       
+        {
+          on = ["p"];
+          run = "paste";
+          desc = "paste";
+        } 
+        {
           on = ["f"];
           run = "plugin jump-to-char";
           desc = "jump to char";

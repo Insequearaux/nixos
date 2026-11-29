@@ -13,12 +13,14 @@ in
       xwayland-satellite
       blueman
       emote
+      imagemagick
       wtype
       wl-clipboard
       direnv
       grim
       slurp
       cava
+      wdisplays
       #kdePackages.dolphin
       cifs-utils
       inputs.agenix.packages.x86_64-linux.default
@@ -33,8 +35,9 @@ in
       wineWow64Packages.stable
       bottles
       htop
-      _7zz
       zip
+      _7zz
+      ouch
       swayimg
       unzip
       xdg-utils

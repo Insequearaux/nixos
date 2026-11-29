@@ -37,10 +37,8 @@
     rofi.enable = true;
     swaylock.enable = true;
     yazi.enable = true;
-    #nixcord.enable = true;
-    nixvim.enable = false;
+    nixcord.enable = true;
     wpaperd.enable = false;
-    wayprompt.enable = false;
   };
 #
 #  cursor = {
