@@ -17,6 +17,7 @@ xdg = {
       "application/vnd.oasis.opendocument.spreadsheet" = ["libreoffice-calc.desktop"];
       "application/pdf" = ["floorp.desktop"];
       "application/zip" = ["yazi-archive.desktop"];
+      "application/typescript" = ["nvim.desktop"];
 
       "image/png" = ["swayimg.desktop"];
       "image/jpeg" = ["swayimg.desktop"];

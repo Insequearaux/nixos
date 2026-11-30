@@ -172,8 +172,14 @@
     "bootvine_2": {
       "inputs": {
         "crane": "crane_2",
-        "flake-parts": "flake-parts_3",
-        "import-tree": "import-tree_3",
+        "flake-parts": [
+          "korimer-flake",
+          "flake-parts"
+        ],
+        "import-tree": [
+          "korimer-flake",
+          "import-tree"
+        ],
         "nixpkgs": [
           "korimer-flake",
           "nixpkgs"
@@ -386,28 +392,6 @@
     },
     "flake-parts_3": {
       "inputs": {
-        "nixpkgs-lib": [
-          "korimer-flake",
-          "bootvine",
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1793576659,
-        "narHash": "sha256-V1h85lUaJBQoHFrB2vpXZOE0Ju1MYSnIpsehoVZYlDo=",
-        "owner": "hercules-ci",
-        "repo": "flake-parts",
-        "rev": "ea2630b7470978622c7689a1ff75d2b389175399",
-        "type": "github"
-      },
-      "original": {
-        "owner": "hercules-ci",
-        "repo": "flake-parts",
-        "type": "github"
-      }
-    },
-    "flake-parts_4": {
-      "inputs": {
         "nixpkgs-lib": "nixpkgs-lib_2"
       },
       "locked": {
@@ -424,7 +408,7 @@
         "type": "github"
       }
     },
-    "flake-parts_5": {
+    "flake-parts_4": {
       "inputs": {
         "nixpkgs-lib": [
           "stylix",
@@ -1181,21 +1165,6 @@
       "locked": {
         "lastModified": 1788467110,
         "narHash": "sha256-ljEMTXP/rH0tOvDzc9gzwww6KcHRPRnEHzd9lK48V7s=",
-        "owner": "vic",
-        "repo": "import-tree",
-        "rev": "eb1b52eaecc57f7c136d07ae8a93e724dfecac46",
-        "type": "github"
-      },
-      "original": {
-        "owner": "vic",
-        "repo": "import-tree",
-        "type": "github"
-      }
-    },
-    "import-tree_4": {
-      "locked": {
-        "lastModified": 1788467110,
-        "narHash": "sha256-ljEMTXP/rH0tOvDzc9gzwww6KcHRPRnEHzd9lK48V7s=",
         "owner": "denful",
         "repo": "import-tree",
         "rev": "eb1b52eaecc57f7c136d07ae8a93e724dfecac46",
@@ -1213,7 +1182,7 @@
         "bootvine": "bootvine_2",
         "easy-hosts": "easy-hosts_2",
         "flake-file": "flake-file",
-        "flake-parts": "flake-parts_4",
+        "flake-parts": "flake-parts_3",
         "flake-root": "flake-root",
         "flatpak": "flatpak",
         "helium": "helium",
@@ -1224,7 +1193,7 @@
         "hyprland-plugins": "hyprland-plugins",
         "hyprspace": "hyprspace",
         "hyprsplit": "hyprsplit",
-        "import-tree": "import-tree_4",
+        "import-tree": "import-tree_3",
         "korimer-mini-server": "korimer-mini-server",
         "korimer-waybar": "korimer-waybar",
         "mango": "mango",
@@ -1238,16 +1207,17 @@
           "nixpkgs"
         ],
         "nnwg": "nnwg",
+        "piri": "piri",
         "stablepkgs": "stablepkgs",
         "systems": "systems",
-        "waveforms": "waveforms"
+        "vpn-confinement": "vpn-confinement"
       },
       "locked": {
-        "lastModified": 1795564379,
-        "narHash": "sha256-c8IPPyR9uQZQKF7QcxLIg/nb7sZQbshM3DCMKaHoevo=",
+        "lastModified": 1796056815,
+        "narHash": "sha256-zfbgMcx5FcUCDxvS3xsJcXw4VIdQRjMIek/4nmDi2MU=",
         "owner": "Korimer",
         "repo": "nix-s-os",
-        "rev": "11c5785ea919f26f905bf2ba8b9dfd8a249fe650",
+        "rev": "c17de821293ec2fa8a667fb1f74574dbdde9cc2d",
         "type": "github"
       },
       "original": {
@@ -1683,19 +1653,6 @@
     },
     "nixpkgs_2": {
       "locked": {
-        "lastModified": 1794840529,
-        "narHash": "sha256-i4bQ1+DYOg+08KQNJDtmhTlFnn1DYUMKGzVOfBt23mQ=",
-        "rev": "e21fec321d73511849707a7585e4ea155ee4bf40",
-        "type": "tarball",
-        "url": "https://releases.nixos.org/nixpkgs/nixpkgs-26.11pre1122334.e21fec321d73/nixexprs.tar.zst"
-      },
-      "original": {
-        "id": "nixpkgs",
-        "type": "indirect"
-      }
-    },
-    "nixpkgs_3": {
-      "locked": {
         "lastModified": 1795371335,
         "narHash": "sha256-3Xq+XlDu5l+UJ0cc+Jigs84+tz7Qu92NgXVHgJwC52M=",
         "rev": "619c39f6eac5d1ed6b8f073a9414baf7034b2356",
@@ -1753,6 +1710,27 @@
         "type": "github"
       }
     },
+    "piri": {
+      "inputs": {
+        "nixpkgs": [
+          "korimer-flake",
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1787823289,
+        "narHash": "sha256-pEZYmm4iYpS+LEBrstUNfIgAZm1VlI2S+7W41BLhoGk=",
+        "owner": "Asthestarsfalll",
+        "repo": "piri",
+        "rev": "fdfa170eee55af03e21d3626901ad7f45c3a8197",
+        "type": "github"
+      },
+      "original": {
+        "owner": "Asthestarsfalll",
+        "repo": "piri",
+        "type": "github"
+      }
+    },
     "pre-commit-hooks": {
       "inputs": {
         "flake-compat": "flake-compat",
@@ -1791,7 +1769,7 @@
         "nix-index-database": "nix-index-database_2",
         "nixcord": "nixcord",
         "nixos-hardware": "nixos-hardware_2",
-        "nixpkgs": "nixpkgs_3",
+        "nixpkgs": "nixpkgs_2",
         "spicetify-nix": "spicetify-nix",
         "stylix": "stylix",
         "waylandar": "waylandar",
@@ -1943,7 +1921,7 @@
         "base16-helix": "base16-helix",
         "base16-vim": "base16-vim",
         "firefox-gnome-theme": "firefox-gnome-theme",
-        "flake-parts": "flake-parts_5",
+        "flake-parts": "flake-parts_4",
         "gnome-shell": "gnome-shell",
         "nixpkgs": [
           "nixpkgs"
@@ -2166,21 +2144,18 @@
         "type": "github"
       }
     },
-    "waveforms": {
-      "inputs": {
-        "nixpkgs": "nixpkgs_2"
-      },
+    "vpn-confinement": {
       "locked": {
-        "lastModified": 1792224924,
-        "narHash": "sha256-HfPAPsdNnigUtOmJwvDXoOtkbtQHzjiPGpfM4HknzKg=",
-        "owner": "liff",
-        "repo": "waveforms-flake",
-        "rev": "66ce691a2a04b3b1a50d8cd20b99e29393935d11",
+        "lastModified": 1794523109,
+        "narHash": "sha256-AwEm7+NWkEgyZsKLlR3a0qU/V0uIirwCuxSLpmAiufA=",
+        "owner": "Maroka-chan",
+        "repo": "VPN-Confinement",
+        "rev": "eeab5446fdbba273905da915805db665524abda6",
         "type": "github"
       },
       "original": {
-        "owner": "liff",
-        "repo": "waveforms-flake",
+        "owner": "Maroka-chan",
+        "repo": "VPN-Confinement",
         "type": "github"
       }
     },
