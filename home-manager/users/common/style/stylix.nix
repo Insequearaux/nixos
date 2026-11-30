@@ -11,8 +11,8 @@
 #  # base16Scheme = "${pkgs.base16-schemes}/share/themes/mocha.yaml";
 #  # base16Scheme = "${pkgs.base16-schemes}/share/themes/rose-pine.yaml";
 #  # base16Scheme = "${pkgs.base16-schemes}/share/themes/terracotta.yaml";
-  base16Scheme = ./schemes/matugen-scheme.yaml; 
-  #image = ../../../wallpapers/landscape/main.jpg;
+  #base16Scheme = ./schemes/matugen-scheme.yaml; 
+  image = ../../../wallpapers/landscape/main.jpg;
   polarity = "dark";
 #
   targets = {
@@ -37,8 +37,7 @@
     rofi.enable = true;
     swaylock.enable = true;
     yazi.enable = true;
-    #nixcord.enable = true;
-    nixvim.enable = false;
+    nixcord.enable = true;
     wpaperd.enable = false;
   };
 #

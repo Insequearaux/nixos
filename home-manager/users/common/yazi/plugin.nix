@@ -1,56 +1,5 @@
 {pkgs,inputs,...}:{
   programs.yazi = {
-    enable = true;
-    settings = {
-      mgr = {
-        show_hidden = true;
-      };
-      opener = {
-        libreoffice = [
-        {
-          run = ''libreoffice %s'';
-          orphan = true;
-          desc = "LibreOffice";
-        }
-        ];
-      };
-      open = {
-        prepend_rules = [
-          { mime = "applications/vnd.oasis.opendocument.text"; use = "ibreoffice"; }
-        { url = "*.odt"; use = "libreoffice"; }
-        ];
-      };
-    };
-    keymap = {
-      mgr = {
-        prepend_keymap = [
-        {
-          on = ["T"];
-          run = "shell \'alacritty --working-directory \"$PWD\" &\' --orphan";
-          desc = "open alacritty in current dir";
-        }
-        {
-          on = ["!"];
-          run = "shell \"$SHELL\" --block";
-          desc = "Open $SHELL here";
-        }
-        {
-          on = ["<enter>"];
-          run = "plugin smart-enter";
-          desc = "smart enter";
-        }
-        {
-          on = ["p"];
-          run = "plugin smart-paste";
-          desc = "smart paste";
-        }       {
-          on = ["f"];
-          run = "plugin jump-to-char";
-          desc = "jump to char";
-        }
-        ];
-      };
-    };
     plugins = {
       git = {
         package = pkgs.yaziPlugins.git;
@@ -118,6 +67,9 @@
       yazi-picker = {
         package = inputs.yazi-picker.packages.${pkgs.system}.plugin;
         setup = false;
+      };
+      compress = {
+        package = pkgs.yaziPlugins.compress;
       };
     };
   };

@@ -7,6 +7,20 @@
       HandleLidSwitchExternalPower = "lock"; 
     };
         fprintd.enable = true;
+
+keyd = {
+  enable = true;
+  keyboards = {
+    default = {
+      ids = [ "*" ];
+      settings = {
+        main = {
+          "leftshift+leftmeta+f23" = "layer(meta)";
+        };
+      };
+    };
+  };
+};
   };
   boot = {
     kernelParams = [

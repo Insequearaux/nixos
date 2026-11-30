@@ -2,9 +2,19 @@
 {
   imports = [
     inputs.bootvine.nixosModules.default
+      inputs.nirinit.nixosModules.nirinit
   ];
   powerManagement.enable = true;
   services = {
+    nirinit = {
+      enable = true;
+     # settings = {
+     #   skip.apps = [
+     #     "yazi"
+     #     "kitty" 
+     #   ];
+     # };
+    };  
     bootvine.enable = true;
     blueman.enable = true;
     flatpak = {
@@ -38,9 +48,9 @@
     # Configure keymap in X11
     xserver.xkb = {
       layout = "us";
-      variant = "";
+      variant = "altgr-intl";
+    options = "lv3:ralt_switch_multikey"; # Right Alt; other options include compose:caps, compose:rwin, compose:menu
     };
-
     # Enable CUPS to print documents.
     printing.enable = true;
 

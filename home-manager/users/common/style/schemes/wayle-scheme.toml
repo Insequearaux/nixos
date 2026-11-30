@@ -3,3 +3,68 @@ primary = "#a8c8ff"
 fg = "#a8c8ff"
 fg-muted = "#bdc7dc"
 elevated = "#111318"
+
+[modules.dashboard]
+icon-color = "#111318"
+icon-bg-color = "#a8c8ff"
+
+[modules.hyprland-workspaces]
+container-bg-color = "#111318"
+active-color = "#a8c8ff"
+
+[modules.systray]
+button-bg-color = "#111318"
+
+[modules.clock]
+label-color = "#a8c8ff"
+button-bg-color = "#111318"
+icon-color = "#111318"
+icon-bg-color = "#a8c8ff"
+
+[modules.battery]
+label-color = "#a8c8ff"
+button-bg-color = "#111318"
+icon-color = "#111318"
+icon-bg-color = "#a8c8ff"
+
+[modules.bluetooth]
+label-color = "#a8c8ff"
+button-bg-color = "#111318"
+icon-color = "#111318"
+icon-bg-color = "#a8c8ff"
+
+[modules.network]
+label-color = "#a8c8ff"
+button-bg-color = "#111318"
+icon-color = "#111318"
+icon-bg-color = "#a8c8ff"
+
+[modules.volume]
+label-color = "#a8c8ff"
+button-bg-color = "#111318"
+icon-color = "#111318"
+icon-bg-color = "#a8c8ff"
+
+[modules.microphone]
+label-color = "#a8c8ff"
+button-bg-color = "#111318"
+icon-color = "#111318"
+icon-bg-color = "#a8c8ff"
+
+[modules.media]
+label-color = "#a8c8ff"
+button-bg-color = "#111318"
+icon-color = "#111318"
+icon-bg-color = "#a8c8ff"
+
+[modules.notification]
+label-color = "#a8c8ff"
+button-bg-color = "#111318"
+icon-color = "#111318"
+icon-bg-color = "#a8c8ff"
+
+[modules.window-title]
+label-color = "#a8c8ff"
+button-bg-color = "#111318"
+icon-color = "#111318"
+icon-bg-color = "#a8c8ff"

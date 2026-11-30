@@ -13,21 +13,35 @@ in
       xwayland-satellite
       blueman
       emote
+      imagemagick
       wtype
       wl-clipboard
       direnv
       grim
       slurp
       cava
+      wdisplays
       #kdePackages.dolphin
       cifs-utils
       inputs.agenix.packages.x86_64-linux.default
       jdk
       xdg-desktop-portal
+      vlc
       brightnessctl
+      ddcutil
       xdg-desktop-portal-termfilechooser
       btop
+      wine
+      winetricks
+      wineWow64Packages.stable
+      bottles
       htop
+      zip
+      _7zz
+      ouch
+      swayimg
+      unzip
+      xdg-utils
       #thunar
       ];
     variables = {
@@ -59,7 +73,7 @@ in
     niri = {
       enable = true;
       nfsm.enable = true;
-      #useNautilus = false;
+      useNautilus = false;
     };
     zsh = {
       enable = true;
@@ -88,7 +102,5 @@ in
 #     ${lib.getExe pkgs.nh} home switch -- --flake /etc/nixos
 #    '';
 #};
-
-
 
 }
