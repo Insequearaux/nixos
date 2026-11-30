@@ -26,7 +26,6 @@
               "niri-workspaces"
           ];
           right = [
-            "cpu"
             "ram"
             "systray"
             "battery"
@@ -37,7 +36,7 @@
         }
         ];
       };
-      imports = [ "wayle-scheme.toml" ];
+      #imports = [ "wayle-scheme.toml" ];
       modules = {
         battery = {
           icon-show = true;

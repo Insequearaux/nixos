@@ -7,8 +7,8 @@
     settings = {
 layout = {
   focus-ring = {
-    active-color = colors.base0D;
-    inactive-color = colors.base02;
+    active-gradient._props = {from=colors.base02; to=colors.base04; angle = 75;};
+    inactive-gradient._props = {from=colors.base00; to=colors.base01; angle = 45;};
   };
 };     
     };

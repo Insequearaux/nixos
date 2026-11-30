@@ -52,7 +52,7 @@
         [filechooser]
         cmd=${pkgs.xdg-desktop-portal-termfilechooser}/share/xdg-desktop-portal-termfilechooser/yazi-wrapper.sh
           default_dir=$HOME
-          env=TERMCMD=alacritty --title="filePicker" -e ${pkgs.yazi}
+          env=TERMCMD=kitty --title="filePicker" -e ${pkgs.yazi}
       open_mode=suggested
         save_mode=suggested
         '';

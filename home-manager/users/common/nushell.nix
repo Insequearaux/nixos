@@ -6,8 +6,14 @@
       loadSessionVariables = true;
       
       extraConfig = ''
-      fastfetch
+        fastfetch
       '';
+      extraEnv = ''
+    $env.config.use_kitty_protocol = true
+        '';
+      settings = {
+        show_banner = "short";
+      };
 
 
   };
