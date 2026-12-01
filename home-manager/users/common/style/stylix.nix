@@ -24,8 +24,8 @@
       plugin.enable = false;
     };
     #waybar.enable = true;
-    wayle.enable = true;
-    gtk.enable = false;
+    wayle.enable = false;
+    gtk.enable = true;
     floorp = {
       enable = false;
       profileNames = [
