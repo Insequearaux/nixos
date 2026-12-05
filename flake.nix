@@ -1,7 +1,9 @@
 {
   description = "A very basic flake";
 
-  inputs = {
+  inputs = 
+
+  {
     nixpkgs.url = "https://channels.nixos.org/nixpkgs-unstable/nixexprs.tar.zst";
     spicetify-nix = {
       url = "github:Gerg-L/spicetify-nix";
@@ -56,10 +58,6 @@
       url = "git+https://codeberg.org/wvhulle/bootvine";
       inputs.nixpkgs.follows = "nixpkgs";
     };
-    yazi-picker = {
-      url = "github:kkllffaa/yazi-picker";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
     matugen = {
       url = "github:InioX/matugen";
       inputs.nixpkgs.follows = "nixpkgs";
@@ -78,6 +76,7 @@
     };
     nix-cachyos-kernel = {
       url = "github:xddxdd/nix-cachyos-kernel/release";
+      inputs.nixpkgs.follows = "nixpkgs";
     };
     self = {};
   };

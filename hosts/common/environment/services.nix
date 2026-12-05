@@ -8,12 +8,12 @@
   services = {
     nirinit = {
       enable = true;
-     # settings = {
-     #   skip.apps = [
-     #     "yazi"
-     #     "kitty" 
-     #   ];
-     # };
+      settings = {
+        skip.apps = [
+          "yazi"
+          "kitty" 
+        ];
+      };
     };  
     bootvine.enable = true;
     blueman.enable = true;
@@ -38,11 +38,14 @@
 
     xrdp = {
       enable = true;
-      defaultWindowManager = "niri";
+      defaultWindowManager = "${pkgs.xfce.xfce4-session}/bin/xfce4-session";
       openFirewall = true;
     };
 
-    xserver.enable = true;
+    xserver= {
+      enable = true;
+      desktopManager.xfce.enable = true;
+    };
     displayManager.sddm.enable = true;
 
     # Configure keymap in X11
@@ -84,7 +87,7 @@
     extraHosts = ''
       10.1.224.83 clay
       10.225.35.124 girl-in-shell
-      10.2225.90.40 kurisu
+      10.184.92.232 kurisu
       '';
   };
   security.rtkit.enable = true;

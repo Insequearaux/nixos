@@ -33,6 +33,11 @@
           devices = ["clay" "kurisu" "girl-in-shell"];
           id = "etcnixoscfg";
         };
+        "battotheheavens" = {
+          path = "~/.local/share/godot/app_userdata/bat to the heavens";
+          devices = ["clay" "kurisu" "girl-in-shell"];
+          id = "battotheheavens";
+        };
       };
     };
 
