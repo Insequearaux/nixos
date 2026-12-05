@@ -8,12 +8,12 @@
   services = {
     nirinit = {
       enable = true;
-     # settings = {
-     #   skip.apps = [
-     #     "yazi"
-     #     "kitty" 
-     #   ];
-     # };
+      settings = {
+        skip.apps = [
+          "yazi"
+          "kitty" 
+        ];
+      };
     };  
     bootvine.enable = true;
     blueman.enable = true;
@@ -84,16 +84,10 @@
     extraHosts = ''
       10.1.224.83 clay
       10.225.35.124 girl-in-shell
-      10.2225.90.40 kurisu
+      10.184.92.232 kurisu
       '';
   };
   security.rtkit.enable = true;
-  boot.loader.systemd-boot.enable = true;
-  boot.loader.efi.canTouchEfiVariables = true;
-
-
-  # Use latest kernel.
-  boot.kernelPackages = pkgs.linuxPackages_latest;
 
   networking.wireless.enable = true;  # Enables wireless support via wpa_supplicant.
 

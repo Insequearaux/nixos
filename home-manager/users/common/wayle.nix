@@ -1,4 +1,4 @@
-{pkgs,lib,...}:{
+{config,pkgs,lib,...}:{
   services.wayle = {
     enable = true;
     package = pkgs.wayle;
@@ -26,7 +26,6 @@
               "niri-workspaces"
           ];
           right = [
-            "cpu"
             "ram"
             "systray"
             "battery"
@@ -37,7 +36,23 @@
         }
         ];
       };
-      imports = [ "wayle-scheme.toml" ];
+      #imports = [ "wayle-scheme.toml" ];
+      styling.palette = 
+        let
+      colors = config.lib.stylix.colors.withHashtag;
+      in
+      {
+      bg = colors.base00;
+      blue = colors.base0D;
+      elevated = colors.base02;
+      fg = colors.base05;
+      fg-muted = colors.base04;
+      green = colors.base0B;
+      primary = colors.base0D;
+      red = colors.base08;
+      surface = colors.base01;
+      yellow = colors.base0A;
+      };
       modules = {
         battery = {
           icon-show = true;

@@ -24,16 +24,19 @@ in
       #kdePackages.dolphin
       cifs-utils
       inputs.agenix.packages.x86_64-linux.default
+      
       jdk
       xdg-desktop-portal
       vlc
       brightnessctl
+      ddcutil
       xdg-desktop-portal-termfilechooser
       btop
       wine
       winetricks
       wineWow64Packages.stable
       bottles
+      inputs.korimer-flake.packages.x86_64-linux.posix-nu
       htop
       zip
       _7zz
@@ -74,12 +77,8 @@ in
       nfsm.enable = true;
       useNautilus = false;
     };
-    zsh = {
-      enable = true;
-      enableGlobalCompInit = false;
-    };
   };
-  users.defaultUserShell = pkgs.zsh;
+  users.defaultUserShell = inputs.korimer-flake.packages.x86_64-linux.posix-nu;
 
 
   fonts = {

@@ -7,7 +7,7 @@
       {
         output = {
 
-          _args = ["DP-4"];
+          _args = ["DP-1"];
           _children = [
 
           {mode = "1920x1080@60";}
@@ -20,7 +20,7 @@
       }{
         output = {
 
-          _args = ["DP-5"];
+          _args = ["DP-2"];
           _children = [
 
           {mode = "1920x1080@60";}
@@ -33,7 +33,7 @@
       }{
         output = {
 
-          _args = ["DP-6"];
+          _args = ["DP-3"];
           _children = [
 
           {mode = "1920x1080@60";}
@@ -47,7 +47,7 @@
       }{
         output = {
 
-          _args = ["HDMI-A-4"];
+          _args = ["HDMI-A-1"];
           _children = [
 
           {mode = "1920x1080@60";}

@@ -65,6 +65,9 @@
         "Mod+Shift+C" = {
           spawn = ["waylandar-dashboard"];
         };
+        "Mod+Ctrl+P" = {
+          spawn-sh = ["systemctl --user is-active --quiet wlsunset && systemctl --user stop wlsunset || systemctl --user start wlsunset"];
+        };
         "Mod+Shift+Tab".toggle-overview = [];
       };
     };
