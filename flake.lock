@@ -274,6 +274,7 @@
         "owner": "nix-community",
         "repo": "fenix",
         "rev": "012c1a71bd93921f320def3d0e586cc4dd332b65",
+<<<<<<< HEAD
         "type": "github"
       },
       "original": {
@@ -296,6 +297,8 @@
         "owner": "nix-community",
         "repo": "fenix",
         "rev": "592daa37b5a3175c61541329b64d6c1972303bc1",
+=======
+>>>>>>> a19e9cd7a3e6919149d441df07d88b3ffc21625e
         "type": "github"
       },
       "original": {
@@ -523,24 +526,6 @@
           "nfsm-flake",
           "systems"
         ]
-      },
-      "locked": {
-        "lastModified": 1731533236,
-        "narHash": "sha256-l0KFg5HjrsfsO/JpG+r7fRrqm12kzFHyUHqHCVpMMbI=",
-        "owner": "numtide",
-        "repo": "flake-utils",
-        "rev": "11707dc2f618dd54ca8739b309ec4fc024de578b",
-        "type": "github"
-      },
-      "original": {
-        "owner": "numtide",
-        "repo": "flake-utils",
-        "type": "github"
-      }
-    },
-    "flake-utils_3": {
-      "inputs": {
-        "systems": "systems_6"
       },
       "locked": {
         "lastModified": 1731533236,
@@ -1501,7 +1486,13 @@
       "inputs": {
         "flake-compat": "flake-compat_3",
         "flake-parts": "flake-parts_4",
+<<<<<<< HEAD
         "nixpkgs": "nixpkgs_2"
+=======
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+>>>>>>> a19e9cd7a3e6919149d441df07d88b3ffc21625e
       },
       "locked": {
         "lastModified": 1796111764,
@@ -1767,6 +1758,7 @@
     },
     "nixpkgs_2": {
       "locked": {
+<<<<<<< HEAD
         "lastModified": 1796090349,
         "narHash": "sha256-5srci57zsJ5GoJXaLjCpxTUI/D8FJTt+uDCcC4gMcC0=",
         "owner": "NixOS",
@@ -1783,6 +1775,8 @@
     },
     "nixpkgs_3": {
       "locked": {
+=======
+>>>>>>> a19e9cd7a3e6919149d441df07d88b3ffc21625e
         "lastModified": 1796052521,
         "narHash": "sha256-J7qgw5V7W95KM2PSEKUlVthhtsxf3npBxMnme0nUWPw=",
         "rev": "19160084b0cc42000496021458929aa1b5c34f81",
@@ -1900,11 +1894,10 @@
         "nix-index-database": "nix-index-database_2",
         "nixcord": "nixcord",
         "nixos-hardware": "nixos-hardware_2",
-        "nixpkgs": "nixpkgs_3",
+        "nixpkgs": "nixpkgs_2",
         "spicetify-nix": "spicetify-nix",
         "stylix": "stylix",
-        "waylandar": "waylandar",
-        "yazi-picker": "yazi-picker"
+        "waylandar": "waylandar"
       }
     },
     "rust-analyzer-src": {
@@ -1915,6 +1908,7 @@
         "owner": "rust-lang",
         "repo": "rust-analyzer",
         "rev": "00825977ae82b9bcb984faede1367eff30ad0314",
+<<<<<<< HEAD
         "type": "github"
       },
       "original": {
@@ -1932,6 +1926,8 @@
         "owner": "rust-lang",
         "repo": "rust-analyzer",
         "rev": "74eca73f3b0a41b80228b8e499c7547cc8b2effa",
+=======
+>>>>>>> a19e9cd7a3e6919149d441df07d88b3ffc21625e
         "type": "github"
       },
       "original": {
@@ -2150,21 +2146,6 @@
       "original": {
         "owner": "nix-systems",
         "ref": "future-26.11",
-        "repo": "default",
-        "type": "github"
-      }
-    },
-    "systems_6": {
-      "locked": {
-        "lastModified": 1681028828,
-        "narHash": "sha256-Vy1rq5AaRuLzOxct8nz4T6wlgyUR7zLU309k9mBC768=",
-        "owner": "nix-systems",
-        "repo": "default",
-        "rev": "da67096a3b9bf56a91d16901293e51ba5b49a27e",
-        "type": "github"
-      },
-      "original": {
-        "owner": "nix-systems",
         "repo": "default",
         "type": "github"
       }
@@ -2401,28 +2382,6 @@
       "original": {
         "owner": "Supreeeme",
         "repo": "xwayland-satellite",
-        "type": "github"
-      }
-    },
-    "yazi-picker": {
-      "inputs": {
-        "fenix": "fenix_2",
-        "flake-utils": "flake-utils_3",
-        "nixpkgs": [
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1771892411,
-        "narHash": "sha256-dW87WFb0tWk2nOwp1YLE4rPDpG06n824ZtOAquVtnz0=",
-        "owner": "kkllffaa",
-        "repo": "yazi-picker",
-        "rev": "776ac9c5ac753f3fad985ce7dff38014b3402051",
-        "type": "github"
-      },
-      "original": {
-        "owner": "kkllffaa",
-        "repo": "yazi-picker",
         "type": "github"
       }
     }

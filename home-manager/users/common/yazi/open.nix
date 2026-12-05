@@ -2,19 +2,6 @@
   programs.yazi = {
     settings = {
       opener = {
-#        libreoffice = [
-#        {
-#          run = ''libreoffice %s'';
-#          orphan = true;
-#          desc = "LibreOffice";
-#        }
-#        imv = [
-#        { 
-#          run = "imv %s";          
-#          orphan = true; 
-#          desc = "imv"; 
-#        }
-#        ];      
         extract = [
         {
           run = ''7zz x %s -o*'';

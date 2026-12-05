@@ -3,7 +3,7 @@
   home = {
     sessionVariables = {
       GDK_DEBUG = "portals";
-      GTK_USE_PORTAL = 0;
+      GTK_USE_PORTAL = 1;
     };
   };
   xdg = {      
@@ -45,18 +45,18 @@
         };
       };
     };
-    configFile."xdg-desktop-portal-termfilechooser/config" = {
-      enable = false;
-      force = true;
-      text =  ''
-        [filechooser]
-        cmd=${pkgs.xdg-desktop-portal-termfilechooser}/share/xdg-desktop-portal-termfilechooser/yazi-wrapper.sh
-          default_dir=$HOME
-          env=TERMCMD=kitty --title="filePicker" -e ${pkgs.yazi}
-      open_mode=suggested
-        save_mode=suggested
-        '';
-    };
+#    configFile."xdg-desktop-portal-termfilechooser/config" = {
+#      enable = true;
+#      force = true;
+#      text =  ''
+#        [filechooser]
+#        cmd=${pkgs.xdg-desktop-portal-termfilechooser}/share/xdg-desktop-portal-termfilechooser/yazi-wrapper.sh
+#        default_dir=$HOME
+#        env=TERMCMD=kitty --title="filePicker" -e ${lib.getExe pkgs.yazi}
+#        open_mode=suggested
+#        save_mode=suggested
+#        '';
+#    };
 
   };
 }

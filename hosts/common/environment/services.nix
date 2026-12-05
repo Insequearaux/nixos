@@ -38,11 +38,14 @@
 
     xrdp = {
       enable = true;
-      defaultWindowManager = "niri";
+      defaultWindowManager = "${pkgs.xfce.xfce4-session}/bin/xfce4-session";
       openFirewall = true;
     };
 
-    xserver.enable = true;
+    xserver= {
+      enable = true;
+      desktopManager.xfce.enable = true;
+    };
     displayManager.sddm.enable = true;
 
     # Configure keymap in X11

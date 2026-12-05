@@ -34,6 +34,11 @@
           run = "plugin jump-to-char";
           desc = "jump to char";
         }
+        {
+          on = ["C"];
+          run = "plugin ouch";
+          desc = "compress files";
+        }
         ];
       };
     };
