@@ -39,7 +39,7 @@
 
       binds = {
         "Mod+N" = {
-          spawn = ["floorp"];
+          spawn = ["zen-twilight"];
         };
         "Mod+Shift+N" = {
           spawn-sh = ["kitty -e nvim"];

@@ -13,6 +13,7 @@ window-rule {
     match title="^Picture-in-Picture$"
     match app-id="com.gabm.satty"
     match app-id="com.tomjwatson.Emote"
+    match title="Sign in - Google Accounts — Zen Twilight"
     open-floating true
 }
 
@@ -46,10 +47,9 @@ window-rule {
 }
 
 window-rule {
-  match app-id="com.gabm.satty"
-  focus-ring {
-    off
-  }
+//  match app-id="com.gabm.satty"
+//  match app-id="zen-twilight"
+  draw-border-with-background false
 }
 
 window-rule{
