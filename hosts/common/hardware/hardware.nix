@@ -25,6 +25,7 @@
   # Alternatively, cachyos-latest, cachyos-bore, etc...  
   boot = {
     loader.systemd-boot.enable = true;
+    loader.systemd-boot.configurationLimit = 8;
     loader.efi.canTouchEfiVariables = true;
     kernelPackages = pkgs.cachyosKernels.linuxPackages-cachyos-latest;
   };

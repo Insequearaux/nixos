@@ -11,7 +11,6 @@
 
 
   boot = {
-  loader.systemd-boot.configurationLimit = 8;
   initrd.availableKernelModules = [ "nvme" "xhci_pci" ];
   initrd.kernelModules = [ ];
   kernelModules = [ "kvm-amd" ];

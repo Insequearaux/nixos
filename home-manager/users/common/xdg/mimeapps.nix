@@ -18,6 +18,7 @@ xdg = {
       "application/pdf" = ["floorp.desktop"];
       "application/zip" = ["yazi-archive.desktop"];
       "application/typescript" = ["nvim.desktop"];
+      "application/x-powershell" = ["nvim.desktop"];
 
       "image/png" = ["swayimg.desktop"];
       "image/jpeg" = ["swayimg.desktop"];
@@ -38,6 +39,7 @@ xdg = {
       "text/xml" = ["nvim.desktop"];
       "text/x-lua" = ["nvim.desktop"];
       "text/x-nix" = ["nvim.desktop"];
+      "text/x-shellscipt" = ["kitty.desktop"];
 
       "x-scheme-handler/http" = ["floorp.desktop"];
       "x-scheme-handler/https" = ["floorp.desktop"];
