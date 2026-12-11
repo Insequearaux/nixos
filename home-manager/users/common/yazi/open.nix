@@ -17,7 +17,7 @@
         ];
         nvim-open = [
         {
-          run = "kitty -e nvim %s";
+          run = "neovide %s";
           orphan = true;
           desc = "Open with nvim";
         }

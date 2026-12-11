@@ -11,6 +11,7 @@ in
       home-manager
       xdg-utils
       xwayland-satellite
+      neovide
       blueman
       emote
       imagemagick

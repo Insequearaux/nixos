@@ -42,7 +42,7 @@
           spawn = ["zen-twilight"];
         };
         "Mod+Shift+N" = {
-          spawn-sh = ["kitty -e nvim"];
+          spawn-sh = ["neovide"];
         };
         "Mod+Escape" = {
           spawn-sh = ["kitty -e btop"];
